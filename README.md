@@ -1,23 +1,22 @@
 ### Hi, I'm Oli 👋
 
-Founder of **Dunderfront Software**, a one-person creative software studio exploring games, web applications and AI-assisted tools.
+I run **Dunderfront Software**, a one-person creative studio making games, web apps and AI-assisted tools. I'm self-taught and learn by building, so most of what's here started as "I wonder if I can make that".
 
-**Creative projects**
+**Games**
 
-- **Goblin Guildmate**: a game in development with a playable demo and production art in progress
-- **Project Frontier**: a larger game concept in early visual development
-- **The Gaslight Archive**: a game project in development, with in-game assets being produced
+- **Goblin Guildmate**: my first game, with a playable demo and production art in progress
+- **The Gaslight Archive**: in development, with in-game assets being made
+- **Project Frontier**: a bigger game, currently in early visual development
 
-**Software and research**
+**Software and experiments**
 
-- **SE Hub**: a private, hosted, installable PWA for viewing a personal finance tracker. It uses a read-only Google Sheets connection and has no payment, trading or financial-advice functionality.
-- **Project Roundtable**: an early-stage, local multi-AI collaboration workspace for structured research, brainstorming and project development. It is a prototype, not an autonomous business engine or public service.
-- **Project Cerberus**: personal research into automated market-data collection and trading-related analysis. It is a private experimental project, not a financial service, investment product or source of financial advice.
-- **Project Free Maple / Sprout**: early-stage research into an autonomous AI agent in a simulated 2.5D world. Current work focuses on the project’s security, storage and governance foundations; it is not a deployed autonomous system.
-- **The Freedom Machine**: a working title for a future portfolio of pragmatic modular software and automation projects. It represents an exploratory direction, rather than a live product range.
+- **SE Hub**: a private dashboard for my own finances, built as an installable web app (React, TypeScript, Cloudflare Pages) with a read-only Google Sheets connection
+- **Project Roundtable**: an early prototype of a workspace where several AI models research and brainstorm together on one project
+- **Project Free Maple / Sprout**: early research into an autonomous AI agent living in a simulated 2.5D world, currently laying the security, storage and governance foundations
+- **The Freedom Machine**: the working name for a future set of practical, modular software and automation tools
 
 **How I work**
 
-Self-taught, hands-on and security-minded: I apply least-privilege access, keep secrets out of source code, and use version control and review to develop projects carefully.
+Hands-on and security-minded: least-privilege access, no secrets in code, and everything goes through version control and review.
 
 📫 ocbrown.contact@gmail.com
