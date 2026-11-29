@@ -4,7 +4,7 @@ I run **Dunderfront Software**, a one-person creative studio making games, web a
 
 **Games**
 
-- **Goblin Guildmate**: my first game, with a playable demo and production art in progress
+- **Goblin Guildmate**: a game with a playable demo and production art in progress
 - **The Gaslight Archive**: in development, with in-game assets being made
 - **Project Frontier**: a bigger game, currently in early visual development
 
