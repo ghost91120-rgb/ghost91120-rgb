@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Oli 👋
 
-<!--
-**ghost91120-rgb/ghost91120-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Dunderfront Software**, a one-person studio building games, web apps and AI-powered tools.
 
-Here are some ideas to get you started:
+**Games in development**
+- **Goblin Guildmate**: playable demo, with production asset art
+- **Project Frontier**: a larger game, currently in concept art
+- **The Gaslight Archive**: in development, with in-game assets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Software**
+- **SE Hub**: a personal finance command centre (React, TypeScript, Vite) that reads live data from Google Sheets with read-only OAuth, hosted on Cloudflare Pages as an installable PWA
+- AI-assisted tools and automations, built alongside Claude, ChatGPT and Perplexity
+
+**How I work**
+
+Self-taught, hands-on and security-minded: least-privilege access, no secrets in code, and everything reviewed through pull requests.
+
+📫 ocbrown.contact@gmail.com
